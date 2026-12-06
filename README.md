@@ -2,7 +2,7 @@
 
 ## Cliente nativo em Rust
 
-**Safe Room Native 0.6.0 para Windows x64.** [Baixar instalador](https://github.com/FernandoPestillo/safe-room-releases/releases/download/native-v0.6.0/Safe-Room-Native-0.6.0-x64-setup.exe) · [Versão portátil, notas e checksums](https://github.com/FernandoPestillo/safe-room-releases/releases/tag/native-v0.6.0).
+**Safe Room Native 0.6.2 para Windows x64.** [Baixar instalador](https://github.com/FernandoPestillo/safe-room-releases/releases/download/native-v0.6.2/Safe-Room-Native-0.6.2-x64-setup.exe) · [Versão portátil, notas e checksums](https://github.com/FernandoPestillo/safe-room-releases/releases/tag/native-v0.6.2).
 
 O aplicativo consulta o canal nativo ao abrir e em **Configurações → Atualizações**. A página da versão oferece o instalador para atualização manual.
 
